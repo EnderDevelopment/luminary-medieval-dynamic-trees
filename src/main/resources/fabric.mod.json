@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "medievaltrees",
+  "version": "1.0.0",
+  "name": "Medieval Lush Trees",
+  "description": "A medieval-themed world of dynamic, huge, lush trees that tower over the overworld.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.medievaltrees.MedievalTreesMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
